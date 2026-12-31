@@ -14,7 +14,7 @@
   "dependencies": {
     "axios": "^1.23.0",
     "event-source-plus": "^0.1.15",
-    "html-to-image": "^1.11.13",
+    "html-to-image": "^2.3.67",
     "i18next": "^26.7.2",
     "lucide-react": "^1.97.0",
     "react": "^19.3.1",
