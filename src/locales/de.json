@@ -461,5 +461,16 @@
   "feedback.crash_retry": "Erneut versuchen",
   "feedback.crash_reload": "Seite neu laden",
   "feedback.crash_report": "Problem melden",
-  "feedback.crash_report_desc": "Diese Seite ist abgestürzt. Technische Details werden automatisch mitgesendet."
+  "feedback.crash_report_desc": "Diese Seite ist abgestürzt. Technische Details werden automatisch mitgesendet.",
+  "sales_documents.page_title": "Belege",
+  "sales_documents.page_subtitle": "Angebote, Rechnungen und weitere Belege, die wir Ihnen ausgestellt haben.",
+  "sales_documents.empty": "Noch keine Belege.",
+  "sales_documents.error_load_failed": "Belege konnten nicht geladen werden.",
+  "sales_documents.due": "fällig {{date}}",
+  "sales_documents.prepaid": "bezahlt {{date}}",
+  "sales_documents.cancelled": "storniert",
+  "sales_documents.corrects": "zu {{number}}",
+  "sales_documents.pdf": "PDF",
+  "sales_documents.pdf_failed": "Das PDF konnte nicht geladen werden.",
+  "nav.sales_documents": "Belege"
 }
