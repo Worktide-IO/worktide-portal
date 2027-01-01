@@ -266,6 +266,21 @@ export type PortalAgreements = {
 };
 
 // Rechnungen — read-only invoices mirrored from lexoffice (feature: invoices).
+export type PortalSalesDocument = {
+  id: string;
+  type: 'quote' | 'order' | 'delivery_note' | 'invoice' | 'credit_note' | 'cancellation';
+  typeLabel: string;
+  number: string;
+  documentDate: string;
+  dueDate: string | null;
+  prepaidAt: string | null;
+  grossMinor: number;
+  currency: string;
+  cancelled: boolean;
+  corrects: string | null;
+  subject: string | null;
+};
+
 export type PortalInvoice = {
   id: string;
   number: string;
@@ -708,6 +723,12 @@ export const portalApi = {
 
   invoices: () =>
     api.get<{ invoices: PortalInvoice[] }>('/portal/invoices').then((r) => r.data.invoices),
+
+  salesDocuments: () =>
+    api.get<{ documents: PortalSalesDocument[] }>('/portal/sales_documents').then((r) => r.data.documents),
+
+  salesDocumentPdf: (id: string) =>
+    api.get<Blob>(`/portal/sales_documents/${id}/pdf`, { responseType: 'blob' }).then((r) => r.data),
 
   signAgreement: (id: string, fullName: string) =>
     api.post<PortalAgreement>(`/portal/agreements/${id}/sign`, { fullName }).then((r) => r.data),

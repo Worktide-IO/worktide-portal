@@ -461,5 +461,16 @@
   "feedback.crash_retry": "Try again",
   "feedback.crash_reload": "Reload page",
   "feedback.crash_report": "Report problem",
-  "feedback.crash_report_desc": "This page crashed. Technical details are sent automatically."
+  "feedback.crash_report_desc": "This page crashed. Technical details are sent automatically.",
+  "sales_documents.page_title": "Documents",
+  "sales_documents.page_subtitle": "Quotes, invoices and other documents we issued to you.",
+  "sales_documents.empty": "No documents yet.",
+  "sales_documents.error_load_failed": "Documents could not be loaded.",
+  "sales_documents.due": "due {{date}}",
+  "sales_documents.prepaid": "paid {{date}}",
+  "sales_documents.cancelled": "cancelled",
+  "sales_documents.corrects": "for {{number}}",
+  "sales_documents.pdf": "PDF",
+  "sales_documents.pdf_failed": "The PDF could not be loaded.",
+  "nav.sales_documents": "Documents"
 }
